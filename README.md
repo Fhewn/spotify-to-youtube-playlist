@@ -36,7 +36,7 @@
 ## 🛠️ Kullanılan Teknolojiler
 
 - **API'ler:** Spotify Web API, YouTube Data API v3
-- **Arayüz / İstemci:** *(Buraya React / Swift / Flutter / Python hangisiyle yapacaksan onu yaz)*
+- **Arayüz 
 - **Kimlik Doğrulama:** OAuth 2.0
 
 ---
