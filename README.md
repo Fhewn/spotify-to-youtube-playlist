@@ -19,7 +19,7 @@
 
 ## 📌 Proje Hakkında
 
-**Spotify2YouTube Playlist Sync**, Spotify üzerindeki favori çalma listelerinizi manuel olarak aramaya gerek kalmadan doğrudan YouTube ve YouTube Music hesabınıza aktarmanızı sağlayan hızlı ve pratik bir araçtır.
+**SpotifyYouTube Playlist Sync**, Spotify üzerindeki favori çalma listelerinizi manuel olarak aramaya gerek kalmadan doğrudan YouTube ve YouTube Music hesabınıza aktarmanızı sağlayan hızlı ve pratik bir araçtır.
 
 > **Öne Çıkan Özellik:** Şarkı adı, sanatçı ve süre eşleştirmesi yaparak en doğru YouTube karşılığını bulmaya odaklanır.
 
