@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🎵 Spotify2YouTube Playlist Sync</h1>
+  <h1>🎵 Spotify | YouTube Playlist Sync</h1>
   <p><b>Spotify çalma listelerinizi saniyeler içinde YouTube / YouTube Music çalma listelerine dönüştürün.</b></p>
 
   <p>
